@@ -69,6 +69,11 @@
 | [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
 
 ---
+<p align="center">
+  <img src="./telemetry.svg" alt="Live Oscilloscope & Telemetry" width="100%" />
+</p>
+
+---
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />

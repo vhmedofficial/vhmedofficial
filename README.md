@@ -69,6 +69,13 @@
 | [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
+</picture>
+
+
 ### GitHub Activity
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=vhmedofficial&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />

@@ -75,7 +75,17 @@
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
 </picture>
 
+---
+### 3D Contribution Skyline
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</p>
 
+---
 ### GitHub Activity
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=vhmedofficial&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />

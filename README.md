@@ -1,16 +1,77 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.jpg" alt="Ahmed Montaser — Electrical Engineering, Embedded & Robotics, AI Integration" width="100%" />
+</p>
 
-<!--
-**vhmedofficial/vhmedofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Electrical Engineering @ UTM &nbsp;|&nbsp; Junior Electrical Engineer @ A2TECH</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building robotics hardware, custom KiCad PCBs, embedded firmware, and production-ready AI/MCP integrations.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="mailto:ahmedmontasermohamed@graduate.utm.my">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/vhmedofficial?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+</p>
+
+---
+
+### About Me
+- **Current Role:** Part-time Junior Electrical Engineer at **A2TECH Sdn. Bhd.**, working on mobile robot electrical design, diagnostics, and hardware integration.
+- **Education:** B.Eng. in Electrical Engineering at **Universiti Teknologi Malaysia (UTM)** — currently researching a Fresnel reflection-based optical fiber sensor system (OTDR) for my Final Year Project.
+- **Focus Areas:** Embedded systems (**ESP32, STM32, Arduino**), mobile robotics (**ROS 2, Gazebo, SLAM**), PCB & mechanical design (**KiCad, SolidWorks, CadQuery, OpenSCAD**), and safe **AI / API / MCP** integrations (**Python, FastAPI, SQLite, Google Gemini**).
+
+---
+
+### Tech Stack
+
+**Hardware, Embedded & Robotics**
+
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![OpenSCAD](https://img.shields.io/badge/OpenSCAD-F9D72C?style=flat-square&logo=openscad&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+**AI Integration, Backend & Automation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Featured Projects
+
+| Project | What It Does | Key Stack |
+| :--- | :--- | :--- |
+| [**reliable-mcp-server**](https://github.com/vhmedofficial/reliable-mcp-server) | Hardened read-only SQLite MCP server with driver-level read-only enforcement (`mode=ro`, `PRAGMA query_only=ON`), Pydantic v2 validation, sliding-window rate limiting, structured JSON logging, automated tests, and a written code review. | Python, MCP SDK v2, SQLite, Pydantic |
+| [**ai-integration-architecture**](https://github.com/vhmedofficial/ai-integration-architecture) | Zero-trust AI integration blueprint and Mermaid diagram covering SSO, least-privilege scopes, DLP/PII redaction, and append-only audit logs across 5 business tools. | Architecture, Mermaid, Zero-Trust, DLP |
+| [**ai-business-data-api**](https://github.com/vhmedofficial/ai-business-data-api) | 5-endpoint FastAPI product catalog wrapped with Google Gemini function calling for real-time pricing, stock checks, and order totals. | FastAPI, Google Gemini, Python, REST |
+| [**content-automation-bot**](https://github.com/vhmedofficial/content-automation-bot) | Automated RSS-to-content pipeline powered by n8n, Google Gemini, and Telegram. | n8n, Gemini, Telegram Bot |
+| [**solar-drone-telemetry-api**](https://github.com/vhmedofficial/solar-drone-telemetry-api) | Documented Postman API collection for real-time solar irradiance and UAV flight telemetry via Open-Meteo. | Postman, Open-Meteo, UAV Telemetry |
+| [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
+
+---
+
+### GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vhmedofficial&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhmedofficial&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+</p>

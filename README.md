@@ -12,8 +12,11 @@
   <a href="mailto:ahmedmontasermohamed@graduate.utm.my">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/vhmedofficial1">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://vhmedofficial.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=090D13" alt="Portfolio" />
   </a>
   <a href="https://github.com/vhmedofficial?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
@@ -69,11 +72,11 @@
 | [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
 
 ---
+
 <p align="center">
   <img src="./telemetry.svg" alt="Live Oscilloscope & Telemetry" width="100%" />
 </p>
 
----
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
@@ -81,16 +84,18 @@
 </picture>
 
 ---
+
 ### 3D Contribution Skyline
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/main/profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Skyline" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </p>
 
 ---
+
 ### GitHub Activity
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=vhmedofficial&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />

@@ -12,7 +12,7 @@
   <a href="mailto:ahmedmontasermohamed@graduate.utm.my">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/vhmedofficial1">
+  <a href="https://www.linkedin.com/in/vhmedofficial1/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://vhmedofficial.github.io/">
@@ -65,6 +65,7 @@
 | Project | What It Does | Key Stack |
 | :--- | :--- | :--- |
 | [**reliable-mcp-server**](https://github.com/vhmedofficial/reliable-mcp-server) | Hardened read-only SQLite MCP server with driver-level read-only enforcement (`mode=ro`, `PRAGMA query_only=ON`), Pydantic v2 validation, sliding-window rate limiting, structured JSON logging, automated tests, and a written code review. | Python, MCP SDK v2, SQLite, Pydantic |
+| [**sky-racer-drone**](https://github.com/vhmedofficial/sky-racer-drone) | ESP32-C3 & ESP32-S3 micro-quadcopter firmware (ESP-NOW wireless transmitter), custom KiCad PCB with 5V boost converter, 98g trimmed 3D-printed chassis STL, build gallery, and Betaflight PID tuning. | C++, ESP32, ESP-NOW, KiCad, Betaflight |
 | [**ai-integration-architecture**](https://github.com/vhmedofficial/ai-integration-architecture) | Zero-trust AI integration blueprint and Mermaid diagram covering SSO, least-privilege scopes, DLP/PII redaction, and append-only audit logs across 5 business tools. | Architecture, Mermaid, Zero-Trust, DLP |
 | [**ai-business-data-api**](https://github.com/vhmedofficial/ai-business-data-api) | 5-endpoint FastAPI product catalog wrapped with Google Gemini function calling for real-time pricing, stock checks, and order totals. | FastAPI, Google Gemini, Python, REST |
 | [**content-automation-bot**](https://github.com/vhmedofficial/content-automation-bot) | Automated RSS-to-content pipeline powered by n8n, Google Gemini, and Telegram. | n8n, Gemini, Telegram Bot |

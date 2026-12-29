@@ -71,6 +71,7 @@
 | [**content-automation-bot**](https://github.com/vhmedofficial/content-automation-bot) | Automated RSS-to-content pipeline powered by n8n, Google Gemini, and Telegram. | n8n, Gemini, Telegram Bot |
 | [**solar-drone-telemetry-api**](https://github.com/vhmedofficial/solar-drone-telemetry-api) | Documented Postman API collection for real-time solar irradiance and UAV flight telemetry via Open-Meteo. | Postman, Open-Meteo, UAV Telemetry |
 | [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
+| [stm32-autocar](https://github.com/vhmedofficial/stm32-autocar) | Dual-mode autonomous 100 Hz PD line-following (LM324N) and Bluetooth RC/servo vehicle on STM32F103C8T6 Blue Pill, with hand-soldered L293D protoboard, schematic PDF, Mermaid architecture diagrams, and STM32 HAL firmware. | Embedded C, STM32 HAL, L293D, LM324N, HC-06 |
 
 ---
 

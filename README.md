@@ -72,7 +72,7 @@
 | [**solar-drone-telemetry-api**](https://github.com/vhmedofficial/solar-drone-telemetry-api) | Documented Postman API collection for real-time solar irradiance and UAV flight telemetry via Open-Meteo. | Postman, Open-Meteo, UAV Telemetry |
 | [**small-business-mcp-server**](https://github.com/vhmedofficial/small-business-mcp-server) | Lightweight Model Context Protocol server exposing structured small-business data tools for AI assistants. | Python, MCP, LLM Tools |
 | [stm32-autocar](https://github.com/vhmedofficial/stm32-autocar) | Dual-mode autonomous 100 Hz PD line-following (LM324N) and Bluetooth RC/servo vehicle on STM32F103C8T6 Blue Pill, with hand-soldered L293D protoboard, schematic PDF, Mermaid architecture diagrams, and STM32 HAL firmware. | Embedded C, STM32 HAL, L293D, LM324N, HC-06 |
-
+| [**vhmedofficial-cli**](https://github.com/vhmedofficial/vhmedofficial-cli) | Zero-dependency interactive npm terminal business card (`npx vhmedofficial`) with direct launchers to my portfolio, GitHub, LinkedIn, and CV. | Node.js, CLI, npm |
 ---
 
 <p align="center">
@@ -84,6 +84,14 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
 </picture>
+
+---
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/vhmedofficial">
+    <img src="https://img.shields.io/badge/$_npx_vhmedofficial-0D1117?style=for-the-badge&logo=npm&logoColor=34D399" alt="Run npx vhmedofficial" />
+  </a>
+</p>
 
 ---
 

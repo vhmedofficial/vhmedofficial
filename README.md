@@ -22,6 +22,11 @@
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
+<p align="center">
+  <a href="https://www.npmjs.com/package/vhmedofficial">
+    <img src="https://img.shields.io/badge/$_npx_vhmedofficial-0D1117?style=for-the-badge&logo=npm&logoColor=34D399" alt="Run npx vhmedofficial" />
+  </a>
+</p>
 
 ---
 
@@ -85,15 +90,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
 </picture>
-
-
----
-
-<p align="center">
-  <a href="https://www.npmjs.com/package/vhmedofficial">
-    <img src="https://img.shields.io/badge/$_npx_vhmedofficial-0D1117?style=for-the-badge&logo=npm&logoColor=34D399" alt="Run npx vhmedofficial" />
-  </a>
-</p>
 
 ---
 

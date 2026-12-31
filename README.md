@@ -85,6 +85,18 @@
 | [**vhmedofficial-cli**](https://github.com/vhmedofficial/vhmedofficial-cli) | Zero-dependency interactive npm terminal business card (`npx vhmedofficial`) with direct launchers to my portfolio, GitHub, LinkedIn, and CV. | Node.js, CLI, npm |
 ---
 
+### Open-Source Engineering Tools & CLI
+
+| Tool | What It Does | Stack |
+| :--- | :--- | :--- |
+| [**EE & PCB Workbench Calculator**](https://vhmedofficial.github.io/ee-workbench-calc/) ([repo](https://github.com/vhmedofficial/ee-workbench-calc)) | Offline calculator for IPC-2221 PCB trace width, LM2596 dividers, LiPo runtime, OTDR Fresnel, and UTM GPA. | HTML, CSS, JS |
+| [**Oscilloscope README Action (`@v1`)**](https://github.com/vhmedofficial/oscilloscope-readme-action) | Reusable GitHub Action generating animated phosphor oscilloscope SVG banners (Sine, PWM, Triangle, OTDR). | GitHub Actions, Python, SVG |
+| [**`npx vhmedofficial`**](https://github.com/vhmedofficial/vhmedofficial-cli) ([npm](https://www.npmjs.com/package/vhmedofficial)) | Zero-dependency interactive terminal business card published on npm. | Node.js, CLI, npm |
+| [**Embedded & Robotics Interview Prep**](https://github.com/vhmedofficial/embedded-robotics-interview) | Technical interview guide for MOSFETs, power stages, STM32/ESP32, protocols, PID, and ROS 2 Nav2. | EE, Embedded C, ROS 2 |
+| [**ROS 2 & Embedded Lab Dotfiles**](https://github.com/vhmedofficial/ros2-ee-dotfiles) | One-command Ubuntu ROS 2 aliases and USB `udev` rules for ESP32, STM32 ST-Link, and LiDARs. | Bash, Linux, udev |
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />

@@ -30,6 +30,11 @@
 - **Education:** B.Eng. in Electrical Engineering at **Universiti Teknologi Malaysia (UTM)** — currently researching a Fresnel reflection-based optical fiber sensor system (OTDR) for my Final Year Project.
 - **Focus Areas:** Embedded systems (**ESP32, STM32, Arduino**), mobile robotics (**ROS 2, Gazebo, SLAM**), PCB & mechanical design (**KiCad, SolidWorks, CadQuery, OpenSCAD**), and safe **AI / API / MCP** integrations (**Python, FastAPI, SQLite, Google Gemini**).
 
+<p align="center">
+  <img src="./telemetry.svg" alt="Live Oscilloscope & Telemetry" width="100%" />
+</p>
+
+
 ---
 
 ### Tech Stack
@@ -75,15 +80,12 @@
 | [**vhmedofficial-cli**](https://github.com/vhmedofficial/vhmedofficial-cli) | Zero-dependency interactive npm terminal business card (`npx vhmedofficial`) with direct launchers to my portfolio, GitHub, LinkedIn, and CV. | Node.js, CLI, npm |
 ---
 
-<p align="center">
-  <img src="./telemetry.svg" alt="Live Oscilloscope & Telemetry" width="100%" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
   <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/vhmedofficial/vhmedofficial/output/github-snake.svg" />
 </picture>
+
 
 ---
 

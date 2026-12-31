@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Ahmed Montaser — Electrical Engineering, Embedded & Robotics, AI Integration" width="100%" />
+<img src="./banner.svg" alt="Ahmed Montaser — Electrical Engineering, Embedded & Robotics, AI Integration" width="100%" />
 </p>
 
 <h3 align="center">Electrical Engineering @ UTM &nbsp;|&nbsp; Junior Electrical Engineer @ A2TECH</h3>
